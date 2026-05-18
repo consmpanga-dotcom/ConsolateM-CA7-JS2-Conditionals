@@ -1,0 +1,17 @@
+
+body {
+    background-color: #f2f5f5;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #04011b;
+    font-size: 48px;
+}
+
+#gameResult {
+    font-size: 28px;
+    color: #e20707;
+    margin-top: 30px;
+}
